@@ -1,0 +1,9 @@
+{
+	"name": "datafactorunutan",
+	"location": "eastus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "0cae1f35-a25d-46d5-b162-4b4842090181",
+		"tenantId": "f958e84a-92b8-439f-a62d-4f45996b6d07"
+	}
+}
